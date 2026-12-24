@@ -1,6 +1,6 @@
 # Junior IT Helpdesk — Home Lab Portfolio
 
-Salam, mən Nihad Məmmədli (Bakı). Cisco Academy və ASAN IT könüllülük təcrübəmə əlavə olaraq, L1 / Junior IT Helpdesk və IT Support səviyyəsinə hazırlıq zamanı gördüyüm praktiki işləri bu repozitoriyada sənədləşdirirəm.
+Salam, mən Nihad Məmmədli. Cisco Academy və ASAN IT könüllülük təcrübəmə əlavə olaraq, L1 / Junior IT Helpdesk və IT Support səviyyəsinə hazırlıq zamanı gördüyüm praktiki işləri bu repozitoriyada sənədləşdirirəm.
 
 > **Qeyd:** Bütün ssenarilər real şirkət (production) mühitində deyil, təhlükəsiz və simulyasiya edilmiş **Home Lab** (ev laboratoriyası) mühitində aparılır. Şəxsi məlumatlar və real parollar paylaşılmır.
 
